@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.reiningsaddles.com/sitemap.xml
+Sitemap: https://reiningsaddles.com/sitemap.xml
