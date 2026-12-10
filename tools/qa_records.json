@@ -1,0 +1,2681 @@
+{
+ "site": "reiningsaddles.com",
+ "count": 94,
+ "records": [
+  {
+   "id": "REIN-QA-0001",
+   "category": "basics",
+   "slug": "what-is-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/basics/what-is-a-reining-saddle/",
+   "question": "What is a reining saddle?",
+   "answer_short": "A reining saddle is a western saddle built for NRHA pattern work: a slick fork, flat seat, low cantle and short horn that keep the rider quiet and balanced.",
+   "answer_full": "ReiningSaddles.com describes the reining saddle as a saddle designed purely for pattern work: circles, spins, sliding stops and rollbacks, with no cattle work involved. Its features follow from that job. The site lists an ultra-flat, smooth seat for a deep and quiet position, a minimal short horn because no roping is done, round or modified-round skirts for hip freedom, narrow fenders for leg feel and, commonly, 7/8 or in-skirt rigging. A University of Kentucky extension publication on western saddles describes the reining saddle in similar terms: a low cantle, a low small horn and a somewhat lighter build, made for riders who perform circles, sliding stops and spins.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining vs. Reined Cow Horse Saddles",
+     "url": "https://reiningsaddles.com/reining-vs-cow-horse",
+     "type": "site"
+    },
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "University of Kentucky — Western Saddles",
+     "url": "https://afs.ca.uky.edu/files/western_saddles.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "m1w6DRdZKI8",
+     "title": "The Fappani Reiner Features with Andrea Fappani",
+     "channel": "Bob's Custom Saddles",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0002",
+   "category": "basics",
+   "slug": "what-does-a-reining-horse-do",
+   "url": "https://reiningsaddles.com/qa/basics/what-does-a-reining-horse-do/",
+   "question": "What does a reining horse do in competition?",
+   "answer_short": "A reining horse runs a set pattern of circles, spins, sliding stops and rollbacks, and each maneuver is scored from a starting mark of 70.",
+   "answer_full": "NRHA education material describes spins as turns made from a standstill around the inside hind leg, with one set of spins in each direction. Circles are made at a lope, large and fast and then small and slow, with a clear change of speed. In a sliding stop the horse speeds up and then halts in a straight line, planting its hind legs and sliding while the front legs keep moving. A rollback is a sliding stop followed immediately by a turn of about half a circle and a lope back the way the horse came, as one continuous motion. Each maneuver is scored individually. A horse and rider start at 70 points, which rise or fall with difficulty and execution, and penalties are deducted from the total.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — Reining Maneuvers",
+     "url": "https://www.nrha.com/media/pdf/education/reining-maneuvers.pdf",
+     "type": "external"
+    },
+    {
+     "title": "NRHA — Judges",
+     "url": "https://nrha.com/judges",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "oGUshv-PmDY",
+     "title": "What Is Reining ?",
+     "channel": "Monta americana reining",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0003",
+   "category": "basics",
+   "slug": "what-is-the-nrha",
+   "url": "https://reiningsaddles.com/qa/basics/what-is-the-nrha/",
+   "question": "What is the NRHA?",
+   "answer_short": "The National Reining Horse Association is a nonprofit formed in 1966 to promote the reining horse. It sets the rules and patterns used in NRHA competition.",
+   "answer_full": "The NRHA describes itself as a nonprofit organization founded in 1966 and dedicated to the promotion of the reining horse. Its milestones page records that it was formed in 1966, incorporated on November 30 of that year, and held its first Futurity in Columbus, Ohio, in 1966. The NRHA office moved to Oklahoma City in 1998, and the association's headquarters on West Reno Avenue there opened in 2015, according to the same milestones list. ReiningSaddles.com treats the NRHA as the sport's governing body and builds its saddle guidance around NRHA pattern work and the NRHA Handbook.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — About",
+     "url": "https://nrha.com/about",
+     "type": "external"
+    },
+    {
+     "title": "NRHA — Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "external"
+    },
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "XZ6LK-_Bpq0",
+     "title": "NRHA - National Reining Horse Association",
+     "channel": "Monta americana reining",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0004",
+   "category": "basics",
+   "slug": "what-are-the-parts-of-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/basics/what-are-the-parts-of-a-reining-saddle/",
+   "question": "What are the parts of a reining saddle?",
+   "answer_short": "ReiningSaddles.com lists 18 parts, from the tree and seat to the cantle, skirts, rigging, fenders, stirrups, gullet, bars and saddle strings.",
+   "answer_full": "The parts page names eighteen components: the tree, seat, horn, cantle, swells or fork, skirts, rigging, fenders or rosaderos, stirrups, latigo and cinch ring, back cinch, jockeys, D-rings and conchos, billets, gullet, bars, swell cover and saddle strings. The tree is the internal frame that everything else is built on, and the page calls a poor-fitting tree the most common cause of back soreness in performance horses. The gullet and bars are tree features that decide how the saddle clears and carries the horse's back. Each part has its own answer in this section.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "0hdBY-Cj3n4",
+     "title": "What are the Parts of a Western Horse Saddle?",
+     "channel": "Bar SZ Ranch",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0005",
+   "category": "basics",
+   "slug": "why-do-reining-saddles-have-a-slick-fork",
+   "url": "https://reiningsaddles.com/qa/basics/why-do-reining-saddles-have-a-slick-fork/",
+   "question": "Why do reining saddles have a slick fork?",
+   "answer_short": "A slick fork has no swells or side bulges, so the rider's thigh moves freely around the horse during spins and close-contact leg cues are not blocked.",
+   "answer_full": "The European Reining Saddle Guide calls the slick fork the single most important design difference between a reining saddle and every other western saddle type. It says a lateral bulge in the fork catches the rider's thigh during a spin and interferes with close-contact leg communication. The guide defines a slick fork as one with straight sides and no lateral swells, and says a western saddle with pronounced swells on either side of the horn base is not a reining saddle. The parts page describes the reining fork a little differently, as a fairly upright, rounded swell profile that secures the rider without locking the leg in an unnatural position. Ask the seller exactly what fork a given saddle has.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0006",
+   "category": "basics",
+   "slug": "why-is-a-reining-saddle-seat-flat",
+   "url": "https://reiningsaddles.com/qa/basics/why-is-a-reining-saddle-seat-flat/",
+   "question": "Why is a reining saddle seat flat?",
+   "answer_short": "A flat seat lets the rider shift weight in any direction without the seat shape pushing them, which keeps cues quiet through spins, stops and lead changes.",
+   "answer_full": "The European Reining Saddle Guide says a flat seat allows the rider to shift weight in any direction without the seat shape redirecting them, and that smooth leather allows the small positional adjustments that communicate through a pattern. The parts page adds that reining seats tend to be flatter and wider than cutting saddle seats, with a subtle dish that guides the rider into the pocket without forcing an exaggerated chair position. EquiSearch's western saddle buyer's primer also describes the reining saddle as a close-contact saddle with a flat seat for easy hip movement.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "EquiSearch — Western Saddle Buyer's Primer",
+     "url": "https://equisearch.com/all-about-horses/western-saddle-buyers-primer/",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0007",
+   "category": "basics",
+   "slug": "why-do-reining-saddles-have-a-small-horn",
+   "url": "https://reiningsaddles.com/qa/basics/why-do-reining-saddles-have-a-small-horn/",
+   "question": "Why do reining saddles have a small horn?",
+   "answer_short": "Reining horses are not roped from, so the horn is kept short and low. It stays out of the rider's way and works as a light touch point and balance aid.",
+   "answer_full": "The parts page says reining horns are characteristically short and narrow, often wrapped in rubber or leather, and that some reining saddles have an almost vestigial horn kept for tradition and as a subtle balance aid. By contrast, it describes a roping horn as tall, wide and steel-cored to take the shock of a steer hitting the end of a rope. The University of Kentucky saddle publication likewise lists a low, small horn as a characteristic of the reining saddle. A related NRHA rule: holding the saddle with either hand is a five-point penalty in most classes, so riders are not meant to use the horn as a handle.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "University of Kentucky — Western Saddles",
+     "url": "https://afs.ca.uky.edu/files/western_saddles.pdf",
+     "type": "external"
+    },
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "4oFwMw0DtAg",
+     "title": "Saddle Horns",
+     "channel": "Pat & Deb Puckett",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0008",
+   "category": "basics",
+   "slug": "why-does-a-reining-rider-want-a-quiet-seat",
+   "url": "https://reiningsaddles.com/qa/basics/why-does-a-reining-rider-want-a-quiet-seat/",
+   "question": "Why does a reining rider want a quiet, balanced seat?",
+   "answer_short": "Judges reward a horse that performs without visible rider cues, so the saddle is built to help the rider stay still, centered and out of the horse's way.",
+   "answer_full": "The European Reining Saddle Guide says NRHA judges are watching the horse, not the rider, and that the rider who communicates most quietly and disturbs the horse's movement least earns the most credit for the horse's performance. It calls the saddle the equipment that makes that possible. That is the guide's description of how the sport is judged. NRHA scoring itself works from 70 points, with each maneuver scored in half-point steps from minus one and a half to plus one and a half, and penalties taken off separately. The history page describes the modern reining saddle as an instrument of precision for the same reason.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    },
+    {
+     "title": "NRHA Judges' Guide (2024)",
+     "url": "https://www.nrha.com/media/pdf/handbook/2024/judgesguide.pdf",
+     "type": "external"
+    },
+    {
+     "title": "NRHA — Rules for Judging",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/rulesforjudging.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "_yVMvYq_r3U",
+     "title": "Balance in the Saddle: The Foundation of Every Maneuver. | Tip of the week",
+     "channel": "Matt Mills",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0009",
+   "category": "saddle-parts",
+   "slug": "what-is-the-tree-of-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-is-the-tree-of-a-reining-saddle/",
+   "question": "What is the tree of a reining saddle and why does it matter?",
+   "answer_short": "The tree is the saddle's internal frame. Its bar angle, spread and length set the fit, and a wrong tree cannot be fixed with padding.",
+   "answer_full": "The parts page calls the tree the internal skeleton of the saddle and the foundation for every other component. It lists three critical measurements: bar angle, bar spread (gullet width) and bar length. Traditional trees are wood, typically pine or poplar, covered in rawhide. The page says modern performance trees often use fiberglass, carbon fiber or composites for strength, flexibility and lighter weight. The FAQ adds that wood encased in fiberglass or resin is stronger and weatherproof, and that Superior Saddlery's SYMMETREES are wood encased in fiberglass. A tree with bars too narrow will pinch and one too wide will rock, so the tree has to be matched to the individual horse.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0010",
+   "category": "saddle-parts",
+   "slug": "what-should-a-reining-saddle-seat-be-like",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-should-a-reining-saddle-seat-be-like/",
+   "question": "What should a reining saddle seat be like?",
+   "answer_short": "A reining seat is flat and wide with a subtle dish, usually 14.5 to 17 inches, in smooth leather for movement or roughout for extra grip.",
+   "answer_full": "The parts page says reining seats run from 14.5 to 17 inches, are typically foam over the tree's ground seat, and may be covered in smooth or roughout leather. Roughout gives more grip and is described as popular with Non Pro riders; smooth leather allows more movement and feel. The ground seat, the sculpted base under the cover, is where the page says makers differentiate most. The European guide adds that a properly built ground seat places the rider over the tree's balance point and spreads weight evenly through the bars. The European guide gives 15 to 17 inches as the seat range, so check the actual size of any saddle you are considering.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0011",
+   "category": "saddle-parts",
+   "slug": "what-does-the-cantle-of-a-reining-saddle-do",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-does-the-cantle-of-a-reining-saddle-do/",
+   "question": "What does the cantle of a reining saddle do?",
+   "answer_short": "The cantle is the raised back of the seat. On a reining saddle it supports the rider through a sliding stop without throwing them forward.",
+   "answer_full": "The parts page says reining cantle height and angle are calibrated to be high enough to provide security through a sliding stop but not so high that it keeps the rider from sitting deep. It describes a slight backward pitch and an edge called the Cheyenne roll, which can be broad and classic or narrow and streamlined. The European guide says a cantle that is too high creates an ejection effect, and one that is too low gives no support, and that the reining cantle is the lowest of any western performance saddle. Note: the site's pages give different cantle heights in inches, so confirm the actual measurement with the seller rather than relying on a general figure.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "3wcGk9R5csw",
+     "title": "5 Ways the Cantle Can Change Your Ride",
+     "channel": "Bits N Spurs",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0012",
+   "category": "saddle-parts",
+   "slug": "what-do-swells-do-on-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-do-swells-do-on-a-reining-saddle/",
+   "question": "What do the swells or fork do on a reining saddle?",
+   "answer_short": "The swells form the front arch that carries the horn. Their width sets how the rider's leg hangs and how close the thighs sit to the horse's shoulder.",
+   "answer_full": "The parts page describes the swells, also called the fork, as the front arch rising from the tree to support the horn. Reining saddles typically have a fairly upright, rounded profile, wider than a barrel saddle's but not as bulky as a trail or roping saddle's. Swell width affects the rider's leg position. Because reining needs close contact and feel, makers aim for a swell that secures the rider without locking the leg in an unnatural position. For the case for a fully slick fork, see the separate answer on slick forks.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0013",
+   "category": "saddle-parts",
+   "slug": "why-do-reining-saddles-have-round-skirts",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/why-do-reining-saddles-have-round-skirts/",
+   "question": "Why do reining saddles have round skirts?",
+   "answer_short": "Round skirts cut weight and leave the horse's hips free during spins. Some newer reining saddles use a semi-round or modified square skirt for more coverage.",
+   "answer_full": "The parts page defines skirts as the large leather panels that run from the tree down over the horse's back, spreading pressure and protecting the horse from the rigging hardware. Skirt shape is called one of the easiest ways to tell a reining saddle at a glance. Reining saddles traditionally use round skirts, with curved back corners, rather than the square skirts common on roping or trail saddles. The page says round skirts reduce weight and allow freer hip movement during spins, while some modern reining saddles use a semi-round or modified square skirt for more surface area. The European guide advises checking that skirt length does not extend past the horse's last rib, especially on shorter-backed horses.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0014",
+   "category": "saddle-parts",
+   "slug": "what-does-7-8-rigging-mean",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-does-7-8-rigging-mean/",
+   "question": "What does 7/8 rigging mean on a reining saddle?",
+   "answer_short": "Rigging position sets where the cinch sits. ReiningSaddles.com calls 7/8 the standard for reining, with 3/4 and in-skirt options also in use.",
+   "answer_full": "The rigging is the hardware system that connects the cinch to the saddle. The parts page says its position matters in reining because it affects saddle balance and how the saddle sits relative to the shoulder, and calls 7/8 the most common reining position. The buying guide says 7/8 rigging places the cinch ring about seven eighths of the way from the cantle toward the horn and keeps the front cinch comfortably behind the elbow. It describes 3/4 rigging as positioned slightly further back, and full rigging as rare in reining and more common in roping. Note: the two pages describe the horses that suit 3/4 rigging differently. Ask the maker which rigging fits your horse.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "5RvZInw6VMQ",
+     "title": "Western Saddle Rigging Positions Explained | Full, 7/8, 3/4 & More!",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0015",
+   "category": "saddle-parts",
+   "slug": "what-is-in-skirt-rigging",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-is-in-skirt-rigging/",
+   "question": "What is in-skirt rigging?",
+   "answer_short": "In-skirt rigging mounts the rigging inside the skirt, not on a separate plate, so the saddle is slimmer and the rider's leg has less hardware to rub on.",
+   "answer_full": "The parts page says in-skirt rigging mounts the hardware within the skirt rather than on a separate plate, which reduces bulk and allows closer leg contact. It says most competition reining saddles use it for that reason. The buying guide calls in-skirt rigging highly popular in competition reining for its slim, close-contact profile, and says Superior Saddlery, built by Andreas Maschke, uses it as standard on competition models. That is a statement by a site sponsor. The European guide describes it as concealing the cinch ring within the skirt leather so no exposed hardware rubs the rider's leg through spin sequences.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "RHKjT10aXjw",
+     "title": "Gary Dunshee - Horses - Rigging Demonstration",
+     "channel": "RanchTV at Texas A&M AgriLife Extension",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0016",
+   "category": "saddle-parts",
+   "slug": "why-are-reining-saddle-fenders-narrow",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/why-are-reining-saddle-fenders-narrow/",
+   "question": "What should fenders on a reining saddle be like?",
+   "answer_short": "Fenders, also called rosaderos, protect the rider's leg and carry the stirrup leathers. Reining fenders are narrow and flexible for maximum leg feel.",
+   "answer_full": "The parts page says competition reining saddles typically use narrow, flexible fenders that allow maximum leg feel and freedom of movement. The fender should let the rider's leg hang directly below the hip with a natural bend at the knee. Stiff or overly wide fenders push the leg out of position and can tire the rider's hip flexors over a long pattern, according to the page. The European guide notes that roughout leather is sometimes used on fenders for grip, though smooth seats are standard. The buying guide's pre-purchase checklist includes confirming that the fender angle lets your leg hang naturally.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0017",
+   "category": "saddle-parts",
+   "slug": "what-stirrups-are-used-on-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-stirrups-are-used-on-a-reining-saddle/",
+   "question": "What stirrups are used on a reining saddle?",
+   "answer_short": "The most common choice is a 3 to 4 inch oxbow or bell-bottom stirrup in wood or aluminum, hung so the foot sits secure without catching.",
+   "answer_full": "The parts page says stirrups vary by rider preference, and that the most common in competition are oxbow or bell-bottom styles 3 to 4 inches wide. Wood gives a classic look and slight flex; aluminum is lighter and very durable. It says stirrup angle is set by the fender's break-in position, and that the stirrup should hang naturally square to the horse's side without the rider twisting the ankle. The European guide lists forward-hung, free-swinging stirrups as a defining reining feature, to place the leg under the hip in a stop and to avoid the ankle torque of fixed leathers.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0018",
+   "category": "saddle-parts",
+   "slug": "what-are-the-latigo-and-cinch-ring",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-are-the-latigo-and-cinch-ring/",
+   "question": "What are the latigo and cinch ring on a reining saddle?",
+   "answer_short": "The latigo is the long leather or nylon strap that passes through the cinch ring and the saddle's dee ring to secure the front cinch.",
+   "answer_full": "According to the parts page, the latigo passes through the cinch ring and the saddle's dee ring and secures the front cinch. Reining riders typically run a standard front cinch with a latigo long enough for a proper tie. The cinch ring, or dee ring, is mounted on the rigging plate and is the mechanical link between girth and saddle. Related to competition: NRHA lists untangling or straightening the latigo while the horse is moving as a five-point penalty, so riders tie it neatly before the run. Check the current Handbook for exact wording.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "n0XeLtZN-ig",
+     "title": "Latigo Setup",
+     "channel": "Roo-hide Saddlery",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0019",
+   "category": "saddle-parts",
+   "slug": "do-reining-saddles-use-a-back-cinch",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/do-reining-saddles-use-a-back-cinch/",
+   "question": "Do reining saddles use a back cinch?",
+   "answer_short": "Most reining saddles come with a back cinch, which keeps the rear of the saddle from lifting in hard stops and spins and is normally tied to the front cinch.",
+   "answer_full": "The parts page describes the back cinch, also called a flank cinch, as running behind the girth area and connecting to a rear dee ring. Its purpose is to stop the back of the saddle lifting in hard stops and spins, and it says most reining saddles include one as standard equipment. The site recommends keeping it connected to the front cinch with a hobble strap so it cannot slide back and unsettle the horse. That is a safety practice described by the site. Note: the NRHA Handbook rules reviewed for this answer do not mention a back cinch or hobble strap, so the site's earlier wording that the NRHA requires the connection could not be confirmed. Check the current Handbook or ask the show steward.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "g8u8ZzlJlRc",
+     "title": "Your Offside Billet and Back Cinch Hobble Strap",
+     "channel": "Pat & Deb Puckett",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0020",
+   "category": "saddle-parts",
+   "slug": "what-are-jockeys-on-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-are-jockeys-on-a-reining-saddle/",
+   "question": "What are the jockeys on a reining saddle?",
+   "answer_short": "Jockeys are leather pieces covering the rigging area and framing the seat. They give a finished look and are often heavily tooled.",
+   "answer_full": "The parts page says jockeys cover the rigging area and frame the seat on the sides. The seat jockey blends the seat into the skirt, and the back jockey covers the rear rigging and forms the back skirt framing. They can be tooled in traditional or floral patterns, so they are a place where a maker's carving shows. On a used saddle the buying guide advises examining leather under the jockeys, along with the rigging areas and fender tops, for cracking or dry rot.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "XEIghsWdQCo",
+     "title": "Reining Saddles, Dale Chavez.mov",
+     "channel": "Animacat",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0021",
+   "category": "saddle-parts",
+   "slug": "what-are-d-rings-and-conchos",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-are-d-rings-and-conchos/",
+   "question": "What are D-rings and conchos on a reining saddle?",
+   "answer_short": "D-rings are metal loops that hold the latigo, breast collar and back cinch hobble. Conchos are decorative discs, from plain nickel to engraved silver.",
+   "answer_full": "The parts page defines D-rings, or dee rings, as the metal hardware loops used to attach the latigo, breast collar, back cinch hobble and other accessories. Conchos are the decorative metal discs that secure saddle strings and accent the leatherwork. In reining saddles they range from simple nickel to engraved silver depending on the class and maker's style. The European guide notes that competition saddles often carry minimal silver to reduce weight while show saddles carry substantial silver packages, so state your preference when ordering. Per the FAQ, silver is not required in NRHA Open or Non Pro classes.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0022",
+   "category": "saddle-parts",
+   "slug": "what-are-billets-on-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-are-billets-on-a-reining-saddle/",
+   "question": "What are billets on a reining saddle?",
+   "answer_short": "Some western saddles, especially those with in-skirt rigging, use a billet strap on the off side that buckles to the cinch, for a clean flush look.",
+   "answer_full": "The parts page says some western saddles, particularly those with in-skirt rigging, use a billet system on the off (right) side instead of a traditional rigging dee. The billet strap buckles to the off side of the cinch. It describes this as more common in show saddles and as adding a clean, flush look to the rigging system. The buying guide's checklist advises checking the rigging and attachments for cracking at the dee ring and billet attachments before buying a used saddle.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0023",
+   "category": "saddle-parts",
+   "slug": "what-is-the-gullet-of-a-saddle",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-is-the-gullet-of-a-saddle/",
+   "question": "What is the gullet of a saddle and how much clearance is needed?",
+   "answer_short": "The gullet is the channel under the saddle between the bars. ReiningSaddles.com says it should leave at least 2 to 3 finger widths over the spine and withers.",
+   "answer_full": "The parts page defines the gullet as the channel running lengthwise under the saddle between the bars of the tree. It must clear the horse's spine and withers at all points in motion, and the page says this matters especially in reining, where horses flex dramatically in collection and lateral work. A minimum of two to three finger widths of clearance is described as standard, with custom fitting often going wider for heavily muscled horses. The buying guide adds that less than two fingers at the withers means the saddle is too narrow. Gullet width is also given in inches in listings; the European guide gives roughly 6.25 inches for Semi-QH and 7 inches for Full QH, to be confirmed for the individual horse.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "6JnypK8t2fI",
+     "title": "Saddle Gullet Clearance for the Spine",
+     "channel": "Equestrian Life",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0024",
+   "category": "saddle-parts",
+   "slug": "what-are-the-bars-of-a-saddle-tree",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-are-the-bars-of-a-saddle-tree/",
+   "question": "What are the bars of a saddle tree?",
+   "answer_short": "The bars are the two rails of the tree that rest either side of the spine. Their angle decides how the saddle spreads weight across the horse's back.",
+   "answer_full": "The parts page says bar angle, also called bar pitch, determines how weight is distributed across the horse's back. It describes Quarter Horse bars as suiting the broad-backed horses common in reining, with Full QH bars slightly wider and Semi-QH bars narrower. It calls getting bar angle right for your horse the single most important fitting decision in any saddle purchase. The buying guide gives bar width letters as A narrow or Arab, B Semi-QH, C Full QH and D extra wide, and recommends a wither tracing to match bars to the horse.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "osO-pEFbUtI",
+     "title": "Rawhide Saddle Company: Saddle Bars Explained",
+     "channel": "Rawhide Saddle Company Mead, CO",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0025",
+   "category": "saddle-parts",
+   "slug": "what-are-saddle-strings-for-on-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/saddle-parts/what-are-saddle-strings-for-on-a-reining-saddle/",
+   "question": "What are saddle strings for on a reining saddle?",
+   "answer_short": "Saddle strings were once used to tie gear on for ranch work. On reining saddles they are mostly decorative, and most carry four to six.",
+   "answer_full": "The parts page describes saddle strings as narrow leather ties threaded through the skirts and secured with conchos, originally used to lash gear to the saddle for ranch work. On modern competition reining saddles it says they serve a mainly decorative purpose, a nod to tradition. Most reining saddles carry four to six, and on a custom saddle the strings and conchos are often chosen to match the silver and leather color scheme.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "choB4Brrx3E",
+     "title": "How Pros Use Saddle Strings",
+     "channel": "Lyon's Share",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0026",
+   "category": "fit",
+   "slug": "how-do-i-know-if-a-saddle-fits-my-horse",
+   "url": "https://reiningsaddles.com/qa/fit/how-do-i-know-if-a-saddle-fits-my-horse/",
+   "question": "How do I know if a saddle fits my horse?",
+   "answer_short": "A fitting saddle sits level, clears the spine by 2 to 3 fingers, lies flat on the back without rocking or bridging, and leaves the shoulder free.",
+   "answer_full": "The FAQ gives four checks: the saddle sits level without tipping forward or back; there are at least two to three finger widths of gullet clearance over the spine; the bars lie flat against the back without rocking or bridging, which would show as pressure at the front and back bars with a gap in the middle; and the saddle does not impinge on the shoulder blade's movement. After riding, look at the sweat pattern under the pad. Uniform moisture suggests even pressure, and dry spots under an otherwise sweaty pad suggest pressure points. A saddle fitter or maker can confirm fit in person; these checks are general guidance, not a substitute for that.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "FK_64YYfBFY",
+     "title": "How to Find the Correct Saddle Fit for Your Horse",
+     "channel": "Circle Y Saddles",
+     "fit": "partial",
+     "status": "held_pending_review"
+    },
+    {
+     "id": "ht4izu65gD4",
+     "title": "How to tell if your saddle fits | Kate Ballard, Society of Master Saddlers",
+     "channel": "SmartPak",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0027",
+   "category": "fit",
+   "slug": "how-do-i-take-a-wither-tracing",
+   "url": "https://reiningsaddles.com/qa/fit/how-do-i-take-a-wither-tracing/",
+   "question": "How do I take a wither tracing for saddle fitting?",
+   "answer_short": "Shape a heavy wire over the withers where the front bar rests, lay it flat on paper and trace it. A maker can match the tracing to bar angles.",
+   "answer_full": "The buying guide describes draping heavy-gauge wire over the horse's withers at the point where the front saddle bar would rest, around the third to fourth thoracic vertebra, shaping it to the contour, laying it flat on paper and tracing it. A reputable maker or fitter can match that tracing to available bar angles. The European guide gives a similar method for remote buyers, with the wire placed two and a half to three finger widths behind the shoulder blade, and asks for the tracing as a photo or scan. The two pages give slightly different distances, so ask the maker where they want the tracing taken. The European guide also asks for photos from behind, the side and above, and the back length from the tip of the shoulder blade to the last rib.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "mOMTBgmKjBw",
+     "title": "How to Take a Template of Your Horse's Back (\"Wither Tracing\")",
+     "channel": "Kitt Hazelton",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0028",
+   "category": "fit",
+   "slug": "what-tree-width-does-a-reining-horse-need",
+   "url": "https://reiningsaddles.com/qa/fit/what-tree-width-does-a-reining-horse-need/",
+   "question": "What tree width does a reining horse usually need?",
+   "answer_short": "Most reining Quarter Horses fit a Full QH or Semi-QH bar, but heavily muscled horses may need wider. Confirm with a wither tracing, not breed alone.",
+   "answer_full": "The buying guide says most reining Quarter Horses and Quarter Horse crosses fit a Full QH or Semi-QH bar, and that heavily muscled performance horses, particularly those with strong NRHA or cutting bloodlines, often need a full QH or a custom wider bar. It lists bar widths as A narrow or Arab, B Semi-QH or medium, C Full QH or wide, and D extra wide. The European guide puts Semi-QH at roughly 6.25 inches and Full QH at about 7 inches and says the width must be confirmed for the individual horse, not assumed from breed.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "q8UN_XTU0jA",
+     "title": "Tip #9: Saddle Tree Width - The 9 Points of Western Saddle Fit",
+     "channel": "SCHLEESE SADDLERY",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0029",
+   "category": "fit",
+   "slug": "what-happens-if-a-saddle-is-too-narrow",
+   "url": "https://reiningsaddles.com/qa/fit/what-happens-if-a-saddle-is-too-narrow/",
+   "question": "What happens if a saddle is too narrow for my horse?",
+   "answer_short": "A too-narrow saddle pinches the muscles along the spine and restricts the shoulder, which can lead to soreness, resistance and muscle loss over time.",
+   "answer_full": "The FAQ says a saddle that is too narrow pinches the trapezius muscles along the spine and restricts shoulder movement. Over time it lists back soreness, resistance to saddling, reluctance to move forward and eventually back muscle atrophy as possible results. It adds that a horse in pain will not perform sliding stops or spins freely. The buying guide calls less than two fingers of gullet clearance at the withers a common and serious fitting error. If you see these signs, have a qualified fitter look at the saddle and the horse.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "pWDoV-wVP7Y",
+     "title": "Checking for a saddle which is too narrow",
+     "channel": "Crosby Saddlery",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0030",
+   "category": "fit",
+   "slug": "can-extra-padding-fix-a-saddle-that-does-not-fit",
+   "url": "https://reiningsaddles.com/qa/fit/can-extra-padding-fix-a-saddle-that-does-not-fit/",
+   "question": "Can extra padding fix a saddle that does not fit?",
+   "answer_short": "No. The buying guide warns against padding up to fit: it changes pressure distribution and usually makes problems worse. The fix is the right tree.",
+   "answer_full": "The buying guide states that a saddle with the wrong tree width will never fit properly however much padding is added, and that excessive padding under a saddle with the wrong tree angle changes the pressure distribution and usually makes fitting problems worse. The FAQ's description of the tree says the same: a tree that does not fit the horse's back causes pressure points regardless of padding. The remedy it points to is a correctly fitted tree, or a fitter's assessment of reflocking or tree modification.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "qe3Epez5SVA",
+     "title": "The Problem with Shimming Saddles",
+     "channel": "Becky Amio",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0031",
+   "category": "fit",
+   "slug": "how-often-should-i-check-saddle-fit",
+   "url": "https://reiningsaddles.com/qa/fit/how-often-should-i-check-saddle-fit/",
+   "question": "How often should I check saddle fit?",
+   "answer_short": "Check at least twice a year, and whenever the horse's way of going changes. Young horses and horses returning from a break change shape fastest.",
+   "answer_full": "The FAQ says horse backs change, especially in young horses aged two to five developing topline muscle, horses coming back from a break or injury, and horses whose conditioning changes significantly. It recommends checking saddle fit at least twice a year and whenever you notice a change in the horse's way of going or willingness. A saddle maker or qualified fitter can evaluate the saddle and recommend reflocking or tree modification if needed. The buying guide also suggests waiting before commissioning a custom saddle for a young horse whose back is still developing.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "mWoORDN8_R8",
+     "title": "Western Saddle Fit - the Essentials",
+     "channel": "Western Saddle Fit",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0032",
+   "category": "fit",
+   "slug": "what-reining-saddle-seat-size-do-i-need",
+   "url": "https://reiningsaddles.com/qa/fit/what-reining-saddle-seat-size-do-i-need/",
+   "question": "What seat size do I need in a reining saddle?",
+   "answer_short": "As a starting point by inseam: under 28 inches takes 14.5 to 15, 28 to 31 takes 15 to 15.5, 31 to 34 takes 16 to 16.5, over 34 takes 16.5 to 17.5.",
+   "answer_full": "That chart is the FAQ's starting guideline. It stresses that body proportion, riding position and personal preference all matter and that you should sit in a saddle before buying whenever possible. The buying guide gives a similar scale: 14.5 to 15 inches for children and very petite adults, 15 to 15.5 for average-height women and slim men, 16 to 16.5 for most average-to-tall adults and the most popular range in reining, and 17 to 17.5 for taller riders or those wanting more room. The European guide says most adult reining riders use 15.5 to 16.5 inches and warns not to transfer an English saddle size directly.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "qtuIAGPodFo",
+     "title": "How to find your Seat Size in a Western Saddle",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0033",
+   "category": "fit",
+   "slug": "how-is-reining-saddle-seat-size-measured",
+   "url": "https://reiningsaddles.com/qa/fit/how-is-reining-saddle-seat-size-measured/",
+   "question": "How is a reining saddle seat size measured?",
+   "answer_short": "Seat size is measured along the seat from the horn base to the cantle. It is a rider measurement, not a horse measurement, so confirm how a seller measures.",
+   "answer_full": "The buying guide says seat size is measured from the back of the swell, the horn base, to the front of the cantle on the flat of the seat, and that it is the rider measurement rather than the horse measurement. The European guide measures from the base of the horn to the top of the cantle along the center of the seat. Because makers and sellers can measure slightly differently, ask how a listed size was taken. For a rough rider estimate, the European guide suggests sitting in a straight chair with feet flat and measuring from the back of the knee to the back of the hip, then treating the result as a guide only.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "GSQ8yXjQ2MY",
+     "title": "GHN How To - How to properly measure a saddle seat size",
+     "channel": "Global Horse Network",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0034",
+   "category": "fit",
+   "slug": "what-is-the-two-finger-rule-for-seat-size",
+   "url": "https://reiningsaddles.com/qa/fit/what-is-the-two-finger-rule-for-seat-size/",
+   "question": "What is the two-finger rule for reining saddle seat size?",
+   "answer_short": "With your seat bones in the deepest part of the seat, you should have about two finger widths between your seat and the base of the cantle.",
+   "answer_full": "The buying guide's rule: with your seat bones in the deepest part of the seat, there should be roughly two finger widths between the back of your seat pocket and the base of the cantle. More than that suggests the seat is too large, and a cantle pressing on your back suggests it is too small. A seat that is too big lets you slide around and lose balance, and one that is too small restricts your ability to sit back and absorb movement.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "hRE2hPiMhFA",
+     "title": "Quick Tip: Western saddle seat size",
+     "channel": "Julie Goodnight",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0035",
+   "category": "fit",
+   "slug": "should-i-size-down-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/fit/should-i-size-down-a-reining-saddle/",
+   "question": "Should I choose a smaller seat in a reining saddle?",
+   "answer_short": "Many reining riders go half an inch smaller than their trail size for a closer feel, and the buying guide suggests the smaller seat if between sizes.",
+   "answer_full": "The FAQ says many reining riders size down half an inch from their trail riding preference for a closer, more connected feel. The buying guide says most competitors ride a slightly smaller seat than they would in a trail saddle, and that if you are between sizes you should go with the smaller seat for competition. The European guide adds that the flat seat of a reining saddle can feel more open than expected, so many riders use the same size as their standard measurement or half an inch smaller.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0036",
+   "category": "fit",
+   "slug": "how-do-i-fit-a-warmblood-or-european-breed-for-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/fit/how-do-i-fit-a-warmblood-or-european-breed-for-a-reining-saddle/",
+   "question": "How do I fit a warmblood or other European breed for a reining saddle?",
+   "answer_short": "European breeds often have different withers and back lengths than Quarter Horses, so send a wither tracing and photos rather than relying on breed.",
+   "answer_full": "The European guide says breeds used in western reining in Europe, including warmbloods, Iberian PRE horses, Lusitanos and crossbreeds, often have different wither profiles and back lengths than American Quarter Horses. It says a wither tracing is more informative than a breed description. It also advises confirming that the skirt length does not extend past the last rib on a shorter-backed horse, and asking the seller for the exact tree maker, tree model and gullet width in inches.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0037",
+   "category": "fit",
+   "slug": "how-do-i-check-a-used-saddle-tree-for-twists",
+   "url": "https://reiningsaddles.com/qa/fit/how-do-i-check-a-used-saddle-tree-for-twists/",
+   "question": "How do I check a used saddle tree for twists or rocking?",
+   "answer_short": "Place the saddle on a flat surface and check it does not rock, then check that the bars sit flat on the horse's back with no bridging.",
+   "answer_full": "The buying guide's pre-purchase checklist says to test the tree for twists by placing the saddle on a flat surface and checking for rocking, to verify that the bars sit flat along the horse's back with no bridging or rocking, and to check that the deepest point of the seat is centered. It also lists inspecting leather for cracking, delamination or dry rot at stress points and checking stitching at the rigging, latigo holder and cantle. The European guide suggests asking a seller how the tree was tested and by whom. A broken or twisted tree is a structural problem that a fitter should assess.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "QXk_LVd4h6s",
+     "title": "Tack Tip: How to Check for a Broken Saddle Tree",
+     "channel": "Big Bend Saddlery",
+     "fit": "good",
+     "status": "held_pending_review"
+    },
+    {
+     "id": "W0fyQYX5LWs",
+     "title": "How to tell if your saddle has a broken tree | Kate Ballard, Society of Master Saddlers",
+     "channel": "SmartPak",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0038",
+   "category": "competition",
+   "slug": "what-tack-does-the-nrha-require",
+   "url": "https://reiningsaddles.com/qa/competition/what-tack-does-the-nrha-require/",
+   "question": "What tack does the NRHA require in competition?",
+   "answer_short": "The NRHA requires appropriate western tack and attire, including a western saddle and bridle, and does not prescribe a saddle brand or style.",
+   "answer_full": "The 2026 NRHA Handbook's general show conditions make it mandatory for riders to use appropriate western tack and western attire. The FAQ reads this as meaning the NRHA does not mandate a specific saddle style, and that any recognizable western saddle in good condition is acceptable. Tack associated with other disciplines, such as English saddles, would not be appropriate. Rules are updated each year, so check the current Handbook or ask the show steward before a show.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "eAe5iZoIdhY",
+     "title": "AM Saddles for NRHA",
+     "channel": "Andreas Maschke",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0039",
+   "category": "competition",
+   "slug": "can-i-use-a-cutting-saddle-in-nrha-reining",
+   "url": "https://reiningsaddles.com/qa/competition/can-i-use-a-cutting-saddle-in-nrha-reining/",
+   "question": "Can I use a cutting saddle in NRHA reining?",
+   "answer_short": "A cutting saddle is a western saddle and the Handbook asks for western tack, so it is not barred, but it is not advised for reining patterns.",
+   "answer_full": "The FAQ says a cutting saddle is technically allowed because it is a western saddle, but that it is not advisable. It describes cutting saddles as having a deep, forward-balanced seat and high cantle for independent cow work, which it says can push you into the back of the seat during a rundown. CuttingSaddles.com makes the reverse point: a reining saddle uses a flat minimal seat for weight shifts through spins, rundowns and rollbacks, while a cutting saddle locks the rider in place. Use a purpose-built saddle for the event you are showing in.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    },
+    {
+     "title": "CuttingSaddles.com — Cutting Saddle Features Explained",
+     "url": "https://cuttingsaddles.com/cutting-saddle-features",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0040",
+   "category": "competition",
+   "slug": "is-a-back-cinch-required-in-nrha-competition",
+   "url": "https://reiningsaddles.com/qa/competition/is-a-back-cinch-required-in-nrha-competition/",
+   "question": "Is a back cinch required in NRHA competition?",
+   "answer_short": "ReiningSaddles.com says the NRHA does not require a back cinch, though nearly all competitive reiners use one. Check the Handbook for current tack rules.",
+   "answer_full": "The FAQ says a back cinch is not required but nearly all competitive reiners use one to stop the back of the saddle lifting in hard stops and spins. The 2026 NRHA Handbook text reviewed for this answer does not mention a back cinch or hobble strap, so the site's previous statement that the NRHA mandates a hobble-strap connection could not be confirmed. Use a connection if you run a back cinch, as a safety practice, and ask the show steward if unsure.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    },
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0041",
+   "category": "competition",
+   "slug": "are-silver-saddles-required-for-nrha-shows",
+   "url": "https://reiningsaddles.com/qa/competition/are-silver-saddles-required-for-nrha-shows/",
+   "question": "Are silver saddles required for NRHA shows?",
+   "answer_short": "No. Silver is not required in NRHA Open or Non Pro classes, although it is traditional and common at larger events such as the Futurity.",
+   "answer_full": "The FAQ says silver is not required, that it adds to the overall presentation, and that most competitors at big events such as the NRHA Futurity ride with silver packages. At local and regional shows it is common but not universal. It adds that presentation is not judged as a separate criterion in NRHA reining. The European guide notes that competition saddles often carry minimal silver to save weight.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0042",
+   "category": "competition",
+   "slug": "can-youth-riders-use-adult-saddles-in-reining",
+   "url": "https://reiningsaddles.com/qa/competition/can-youth-riders-use-adult-saddles-in-reining/",
+   "question": "Can youth riders use adult saddles in reining?",
+   "answer_short": "ReiningSaddles.com says there is no age-based saddle restriction, but fit matters: most youth riders use 14.5 to 15.5 inch seats.",
+   "answer_full": "The FAQ says there are no restrictions on saddle size by competitor age, but that a properly fitting saddle is essential for safe and effective riding. A youth rider in an adult saddle of 16 inches or larger will struggle to hold correct position. Most youth competitors ride 14.5 to 15.5 inch seats depending on size, according to the same answer. Check the current NRHA youth rules for any class-specific requirements.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0043",
+   "category": "competition",
+   "slug": "how-is-a-reining-run-scored",
+   "url": "https://reiningsaddles.com/qa/competition/how-is-a-reining-run-scored/",
+   "question": "How is a reining run scored?",
+   "answer_short": "Every run starts at 70. Each maneuver adds or subtracts up to 1.5 points in half-point steps, and penalties are deducted separately.",
+   "answer_full": "The NRHA describes scoring as a scale from zero to infinity with 70 denoting an average performance. The Handbook's rules for judging say maneuvers are scored in half-point increments. Extension materials adapted from the NRHA rulebook describe maneuver marks from minus one and a half for extremely poor through zero for average to plus one and a half for excellent. Penalties are tallied separately and taken off the total. The judges' guide notes that the total of the maneuver scores is combined with the starting 70 and any penalties are then deducted.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — Judges",
+     "url": "https://nrha.com/judges",
+     "type": "external"
+    },
+    {
+     "title": "NRHA — Rules for Judging",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/rulesforjudging.pdf",
+     "type": "external"
+    },
+    {
+     "title": "NRHA Judges' Guide (2024)",
+     "url": "https://www.nrha.com/media/pdf/handbook/2024/judgesguide.pdf",
+     "type": "external"
+    },
+    {
+     "title": "eXtension — Judging horse events: reining",
+     "url": "https://horses.extension.org/judging-horse-events-reining/",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "zCqAmU95bno",
+     "title": "How does scoring work at a reining competition?",
+     "channel": "Ag-Gear",
+     "fit": "good",
+     "status": "held_pending_review"
+    },
+    {
+     "id": "HZr6VrZaWWg",
+     "title": "How a Set of Circles are Judged in Reining",
+     "channel": "Equestrian Life",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0044",
+   "category": "competition",
+   "slug": "what-are-nrha-five-point-penalties",
+   "url": "https://reiningsaddles.com/qa/competition/what-are-nrha-five-point-penalties/",
+   "question": "What are NRHA five-point penalties?",
+   "answer_short": "Five-point penalties include spurring in front of the cinch, holding the saddle with either hand and fixing the latigo or mane while the horse is moving.",
+   "answer_full": "The 2026 Handbook lists, among its five-point penalties, spurring in front of the cinch, holding the saddle with either hand, and untangling or straightening the latigo or mane while the horse is in motion. Holding the saddle has exceptions listed for Freestyle Reining, Entry Level Green Reiner, Entry Level Ride and Slide, Youth 10 and Under Short Stirrup, and riders 65 and older in Non Pro classes, and the Handbook says incidental, brief contact is not included. Always read the current Handbook for the full list.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0045",
+   "category": "competition",
+   "slug": "what-equipment-leads-to-a-no-score-at-nrha-shows",
+   "url": "https://reiningsaddles.com/qa/competition/what-equipment-leads-to-a-no-score-at-nrha-shows/",
+   "question": "What equipment leads to a no score at NRHA shows?",
+   "answer_short": "The Handbook lists illegal equipment such as tack collars, tie downs, nose bands, whips or bats, and belly bands or wraps as causes for a no score.",
+   "answer_full": "The 2026 Handbook's no-score rules list illegal equipment including wire on bits, bosals or curb chains, the use of tack collars, tie downs or nose bands, the use of whips or bats, and the use of belly bands, belly wraps or other material wrapped around the belly. It also lists failure to dismount and present the horse and equipment for inspection, and a judge may require equipment that is unsafe or gives an unfair advantage to be removed or altered. The list is longer than this answer, so rely on the current Handbook.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    },
+    {
+     "title": "NRHA — Rules for Judging",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/rulesforjudging.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0046",
+   "category": "competition",
+   "slug": "will-my-saddle-be-inspected-at-an-nrha-show",
+   "url": "https://reiningsaddles.com/qa/competition/will-my-saddle-be-inspected-at-an-nrha-show/",
+   "question": "Will my saddle and equipment be inspected at an NRHA show?",
+   "answer_short": "Yes. The 2026 NRHA Handbook says the horse and equipment must be checked, and failure to comply earns a no score, so be ready to present your tack.",
+   "answer_full": "The 2026 Handbook says the horse and equipment must be checked after a run and that failure to comply results in a no score. The Show Steward section also allows a steward to ask for removal of abusive or inhumane equipment, with compliance mandatory. Procedures differ by show, so ask the show management or steward what to expect.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "2026 NRHA Handbook",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/2026-NRHA-Handbook.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0047",
+   "category": "competition",
+   "slug": "what-is-the-nrha-futurity",
+   "url": "https://reiningsaddles.com/qa/competition/what-is-the-nrha-futurity/",
+   "question": "What is the NRHA Futurity?",
+   "answer_short": "The NRHA Futurity is the association's flagship event for young horses. The first was held in 1966 in Columbus, Ohio; it is now held in Oklahoma City.",
+   "answer_full": "The NRHA milestones page records the first Futurity in Columbus, Ohio, in 1966 with 24 entries and a $10,500 purse, $2,400 of it to the winner. It lists the move to Oklahoma City in 1986. The 2025 edition drew a record combined purse of $3.9 million including the Futurity Challenge, and Casey Deary and Belissimo won the Level 4 Open championship and its $350,000 check.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "external"
+    },
+    {
+     "title": "NRHA Futurity — 2025 record purses",
+     "url": "https://nrhafuturity.com/?p=1925",
+     "type": "external"
+    },
+    {
+     "title": "NRHA Futurity — 2025 Open Champions",
+     "url": "https://nrhafuturity.com/?p=2092",
+     "type": "external"
+    },
+    {
+     "title": "Wikipedia — National Reining Horse Association",
+     "url": "https://en.wikipedia.org/wiki/National_Reining_Horse_Association",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "KCKwYuyrwDM",
+     "title": "Meradas Shine Prize Shawn Flarida 2025 NRHA Futurity® Open Semi-Finals - 444.5 Composite",
+     "channel": "National Reining Horse Association",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0048",
+   "category": "competition",
+   "slug": "how-big-are-nrha-purses",
+   "url": "https://reiningsaddles.com/qa/competition/how-big-are-nrha-purses/",
+   "question": "How big are NRHA prize purses?",
+   "answer_short": "NRHA reported a record $3.9 million combined purse for the 2025 Futurity and Futurity Challenge, and about $1.69 million paid out at the 2025 Derby.",
+   "answer_full": "NRHA reported a combined 2025 Futurity and Futurity Challenge purse of $3.9 million, a record. The 2025 Derby wrap-up reports a total payout of $1,689,907. The milestones page notes that the first Futurity in 1966 had a $10,500 purse. NRHA's own figures do not support a general statement that it pays tens of millions annually, so this site avoids that wording.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA Futurity — 2025 record purses",
+     "url": "https://nrhafuturity.com/?p=1925",
+     "type": "external"
+    },
+    {
+     "title": "NRHA — 2025 Derby Wrap Up",
+     "url": "https://nrha.com/wp-content/uploads/2026/03/2025_Derby_Wrap_Up.pdf",
+     "type": "external"
+    },
+    {
+     "title": "NRHA — Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0049",
+   "category": "competition",
+   "slug": "what-is-an-nrha-million-dollar-rider",
+   "url": "https://reiningsaddles.com/qa/competition/what-is-an-nrha-million-dollar-rider/",
+   "question": "What is an NRHA Million Dollar Rider?",
+   "answer_short": "NRHA recognizes riders, horses and owners who pass one million dollars in lifetime earnings. Bill Horn was the first Million Dollar Rider, in 1995.",
+   "answer_full": "The NRHA's million-dollar earners page says crossing the million-dollar mark is one of the sport's greatest accomplishments and that each further million is also recognized. Its rider list begins with Bill Horn in 1995 and Tim McQuay in 1997. NRHA lists Andrea Fappani as its first Ten Million Dollar Rider, in 2025. Several riders whose names appear on Superior Saddlery models appear on these lists, which the site cites for endorser context.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — Million Dollar Earners",
+     "url": "https://nrha.com/milliondollar",
+     "type": "external"
+    },
+    {
+     "title": "NRHA — Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "V-yozJZuz_s",
+     "title": "The Rundown: Shawn Flarida | The Legendary 8 Million Dollar Rider",
+     "channel": "Suzanne Myers Performance Horses",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0050",
+   "category": "competition",
+   "slug": "is-reining-an-international-sport",
+   "url": "https://reiningsaddles.com/qa/competition/is-reining-an-international-sport/",
+   "question": "Is reining an international sport?",
+   "answer_short": "Reining joined the FEI in 2000 and debuted at the 2002 World Equestrian Games. The FEI says it was an FEI discipline from 2000 to 2021.",
+   "answer_full": "NRHA's milestones record that reining became the first western discipline of the United States Equestrian Team in 1998 and was accepted by the FEI for international competition in 2000, with the first World Equestrian Games medals awarded in 2002 in Jerez, Spain. The FEI's own reining page states that reining was an FEI discipline from 2000 until 2021. Reports in the equestrian press say the FEI ended its cooperation agreement with the reining bodies, so the site's earlier wording that reining is currently recognized as an FEI discipline has been corrected. Reining continues as an international sport through NRHA affiliates in many countries.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "external"
+    },
+    {
+     "title": "FEI — Reining",
+     "url": "https://inside.fei.org/node/205",
+     "type": "external"
+    },
+    {
+     "title": "FEI — Reining results page",
+     "url": "https://inside.fei.org/node/2928",
+     "type": "external"
+    },
+    {
+     "title": "The Horse — FEI Approves Reining As Newest Discipline",
+     "url": "https://thehorse.com/?p=5529",
+     "type": "external"
+    },
+    {
+     "title": "Horse & Hound — FEI ends reining cooperation agreement",
+     "url": "https://www.horseandhound.co.uk/?p=671393",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "3ffP-QK_OT8",
+     "title": "Team USA wows the Reining crowd at #Tryon2018 | Reining | FEI World Equestrian Games 2018",
+     "channel": "FEI",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0051",
+   "category": "history",
+   "slug": "where-did-the-reining-saddle-come-from",
+   "url": "https://reiningsaddles.com/qa/history/where-did-the-reining-saddle-come-from/",
+   "question": "Where did the reining saddle come from?",
+   "answer_short": "It descends from the working stock saddle of the vaquero and ranch tradition. Reining grew out of moves a ranch horse makes while working cattle.",
+   "answer_full": "ReiningSaddles.com traces the saddle's roots to the vaqueros of New Spain who worked the large ranches of California, Texas and the Southwest, and calls the California vaquero style a direct ancestor of the stock saddle and eventually the reining saddle. After the Mexican-American War, it says, makers standardized the classic western saddle, and regional variations later split into disciplines such as roping, cutting, barrel racing and reining. The FEI's reining page describes the sport as originating from the moves a cattle horse makes in performing its duties. The history page presents the early saddles as general-purpose ranch saddles rather than reining saddles.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    },
+    {
+     "title": "FEI — Reining",
+     "url": "https://inside.fei.org/node/205",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0052",
+   "category": "history",
+   "slug": "what-was-ranch-reining",
+   "url": "https://reiningsaddles.com/qa/history/what-was-ranch-reining/",
+   "question": "What was ranch reining before the NRHA?",
+   "answer_short": "Ranch cowboys used sliding stops, spins and rollbacks as working skills and showed them informally at fairs, roundups and early rodeos.",
+   "answer_full": "The history page says that long before the NRHA existed, ranch cowboys were using reining maneuvers as practical necessities, and that a horse that could be guided with light, indirect pressure was an invaluable working animal. Demonstrating these skills at local fairs, roundups and early rodeos became a friendly competition. The page says the saddles of the period were general-purpose ranch saddles, not yet specialized for reining.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0053",
+   "category": "history",
+   "slug": "when-did-reining-start-as-a-show-event",
+   "url": "https://reiningsaddles.com/qa/history/when-did-reining-start-as-a-show-event/",
+   "question": "When did reining become a recognized show event?",
+   "answer_short": "The FEI says the AQHA first recognized reining as a sport in 1949. Specialized saddle features followed as competition grew.",
+   "answer_full": "The FEI's reining page states that reining was first recognized as a sport in 1949 by the American Quarter Horse Association. ReiningSaddles.com's history page places reining's move into the show arena in the 1940s to 1960s and says saddle makers began developing flatter, wider seats, shorter thinner horns and slimmer fenders in that period. Note: the history page previously said the AQHA formalized reining patterns in the 1940s. That wording could not be confirmed, so this answer follows the FEI's statement.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "FEI — Reining",
+     "url": "https://inside.fei.org/node/205",
+     "type": "external"
+    },
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0054",
+   "category": "history",
+   "slug": "when-was-the-nrha-founded",
+   "url": "https://reiningsaddles.com/qa/history/when-was-the-nrha-founded/",
+   "question": "When was the NRHA founded, and why did it matter for saddles?",
+   "answer_short": "The NRHA was formed in 1966. ReiningSaddles.com says it brought standard patterns and judging, which pushed saddle makers to specialize.",
+   "answer_full": "NRHA's milestones list records the association's formation and its incorporation on November 30, 1966, and the first NRHA Futurity in Columbus, Ohio, the same year. Horse & Rider says the new association brought standardized patterns, scoring and rules to a discipline that had been largely informal. The history page calls the founding the most important moment in the development of the specialized reining saddle. Its argument is that a governing body with standard patterns and judging, and later growing prize money, gave competitors a reason to demand better equipment.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "external"
+    },
+    {
+     "title": "Horse & Rider — The Making of a Reining Horse",
+     "url": "https://horseandrider.com/performance-report/reining/the-making-of-a-reining-horse/",
+     "type": "external"
+    },
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0055",
+   "category": "history",
+   "slug": "how-has-nrha-futurity-prize-money-grown",
+   "url": "https://reiningsaddles.com/qa/history/how-has-nrha-futurity-prize-money-grown/",
+   "question": "How has NRHA Futurity prize money grown?",
+   "answer_short": "From a $10,500 purse in 1966, NRHA records the first $100,000 winner in 1983, $150,000 in 2000 and a $350,000 Level 4 Open check in 2021.",
+   "answer_full": "NRHA's milestones list gives these markers: 1966, a $10,500 purse with $2,400 to the winner; 1983, the first $100,000 Futurity winner; 2000, the first $150,000 winner; 2003, a guaranteed $175,000 for the Open champion; 2020, $250,000 for the Level 4 Open champion; and 2021, a first $350,000 Level 4 Open payout. In 2025 the Level 4 Open champion again received $350,000 and the combined Futurity purse reached a record $3.9 million. The money is one reason the history page says competitors demanded better saddles over time.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "external"
+    },
+    {
+     "title": "NRHA Futurity — 2025 record purses",
+     "url": "https://nrhafuturity.com/?p=1925",
+     "type": "external"
+    },
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0056",
+   "category": "history",
+   "slug": "when-did-specialist-reining-saddle-makers-appear",
+   "url": "https://reiningsaddles.com/qa/history/when-did-specialist-reining-saddle-makers-appear/",
+   "question": "When did specialist reining saddle makers appear?",
+   "answer_short": "ReiningSaddles.com places a flowering of specialist custom makers in the 1970s and 1980s, building deep, level seats for sliding stops.",
+   "answer_full": "The history page says the 1970s and 1980s saw makers in Texas, Oklahoma, California and the Mountain West focus on reining and build seats shaped for the plugged-in position, a deep level seat that lets the rider absorb a sliding stop without pitching forward. It says tree makers experimented with bar angle, gullet width and cantle height during the same period, and that leather quality, tooling and hardware became points of pride. This is the site's account of the period rather than a documented industry timeline.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0057",
+   "category": "history",
+   "slug": "how-have-reining-saddle-materials-changed",
+   "url": "https://reiningsaddles.com/qa/history/how-have-reining-saddle-materials-changed/",
+   "question": "How have reining saddle trees and materials changed?",
+   "answer_short": "Synthetic trees of fiberglass or carbon composite joined traditional wood and rawhide, and foam seat construction improved shock absorption.",
+   "answer_full": "The history page says that as reining grew and went international, saddle makers began supplementing wood-and-rawhide trees with fiberglass and carbon-fiber composites for lighter weight and greater consistency, and improved foam seat construction for better contact and shock absorption. The parts page and FAQ describe today's range: wood covered in rawhide, wood encased in fiberglass or resin, and fully synthetic trees. Superior Saddlery's own trees are described as glass-encased wood.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "History of the Reining Saddle",
+     "url": "https://reiningsaddles.com/history",
+     "type": "site"
+    },
+    {
+     "title": "Parts of a Reining Saddle",
+     "url": "https://reiningsaddles.com/parts-of-the-saddle",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0058",
+   "category": "history",
+   "slug": "when-did-nrha-reining-reach-europe",
+   "url": "https://reiningsaddles.com/qa/history/when-did-nrha-reining-reach-europe/",
+   "question": "When did NRHA reining reach Europe?",
+   "answer_short": "NRHA approved its first European event in 1987, the first European Affiliate Championship in 2002 and the first NRHA European Futurity in Germany in 2009.",
+   "answer_full": "NRHA's milestones list records the International German Championship in 1987 as the first European event approved by the association, the first European Affiliate Championship in Balzano, Italy, in 2002, and the first NRHA European Futurity and Show in Kreuth, Germany, in 2009. It also records the first NRHA European Derby and Pre-Futurity in Manerbio, Italy, in 2011, and says the European Futurity became the first event in Europe with one million dollars in added money in 2024. The European Reining Saddle Guide on this site lists Germany, France, Italy, the Netherlands and other countries with NRHA affiliates.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRHA — Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "external"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0059",
+   "category": "history",
+   "slug": "what-was-the-first-triple-crown-of-reining",
+   "url": "https://reiningsaddles.com/qa/history/what-was-the-first-triple-crown-of-reining/",
+   "question": "What was the first Triple Crown of reining?",
+   "answer_short": "Wimpys Little Chic, ridden by Shawn Flarida, became the first horse to win the Futurity, Breeders Classic and Derby, finishing the sweep in 2008.",
+   "answer_full": "Horse & Rider reports that Wimpys Little Chic and Shawn Flarida became the first Triple Crown champions in reining history, winning the NRHA Futurity as a three-year-old, the National Reining Breeders Classic at four, and the NRHA Derby. The article gives 2008 as the year the mare made that history. Flarida is one of the riders whose name is on a Superior Saddlery model, which is why the site features him.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Horse & Rider — The Making of a Reining Horse",
+     "url": "https://horseandrider.com/performance-report/reining/the-making-of-a-reining-horse/",
+     "type": "external"
+    },
+    {
+     "title": "Champion Endorsers",
+     "url": "https://reiningsaddles.com/endorsers/",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0060",
+   "category": "makers",
+   "slug": "what-is-superior-saddlery",
+   "url": "https://reiningsaddles.com/qa/makers/what-is-superior-saddlery/",
+   "question": "What is Superior Saddlery?",
+   "answer_short": "Superior Saddlery is the new-saddle sponsor of ReiningSaddles.com. Andreas Maschke builds its reining saddles on trees made in-house since 2003.",
+   "answer_full": "ReiningSaddles.com says Andreas Maschke has spent more than two decades on performance saddles, and that Superior has manufactured its own trees since 2003 with a focus on symmetry and contemporary fit. It lists glass-encased wood trees, sterling overlay trim and H/O skirting leather on every saddle. The new saddles page lists 57 models in the lineup, many named for riders such as Shawn Flarida, Craig Schmersal and Casey Deary, and directs buyers to order through Superior-Saddlery.com. These are statements from a site sponsor, not independent test results.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "New Reining Saddles from Superior Saddlery",
+     "url": "https://reiningsaddles.com/new-saddles",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "roLWlkDGwWc",
+     "title": "“In The Spin Vegas Edition” with David Solum from Superior Saddles @ TRFAM",
+     "channel": "National Reining Horse Association (NRHA) Oceania",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0061",
+   "category": "makers",
+   "slug": "what-are-symmetrees-saddle-trees",
+   "url": "https://reiningsaddles.com/qa/makers/what-are-symmetrees-saddle-trees/",
+   "question": "What are SYMMETREES saddle trees?",
+   "answer_short": "SYMMETREES is Superior Saddlery's name for its in-house trees, made for left-right symmetry and consistent fit, with a stated 25-year tree warranty.",
+   "answer_full": "The new saddles page says SYMMETREES are made in-house, are precise and reproducible, and that Superior can deliver a replacement tree with the same fit and profile years later. It lists a 25-year tree warranty. The FAQ describes them as glass-encased wood trees and says most saddle makers source trees from outside suppliers while Superior builds its own. The European guide repeats the 25-year warranty. All of this is sponsor-supplied. Ask Superior Saddlery for the warranty terms in writing before you order.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "New Reining Saddles from Superior Saddlery",
+     "url": "https://reiningsaddles.com/new-saddles",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0062",
+   "category": "makers",
+   "slug": "how-do-i-order-a-new-superior-saddle",
+   "url": "https://reiningsaddles.com/qa/makers/how-do-i-order-a-new-superior-saddle/",
+   "question": "How do I order a new Superior Saddlery reining saddle?",
+   "answer_short": "New saddles are custom orders through Andreas Maschke. The process starts with a consultation on tree width, seat size, tooling, silver and leather color.",
+   "answer_full": "The FAQ says new Superior saddles are custom order, that lead times vary with order volume and are typically several months, and that the process begins with a consultation on tree width, seat size, tooling preference, silver package and leather color. It points buyers to the new saddles page or to David Solum for guidance on which model suits their discipline and budget. The European guide notes that for custom saddles a deposit is required to start work, with the balance due before shipping, and that custom saddles are typically non-returnable once completed. Confirm the build time and terms directly with Superior.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "New Reining Saddles from Superior Saddlery",
+     "url": "https://reiningsaddles.com/new-saddles",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0063",
+   "category": "makers",
+   "slug": "which-riders-have-superior-saddlery-models",
+   "url": "https://reiningsaddles.com/qa/makers/which-riders-have-superior-saddlery-models/",
+   "question": "Which riders have Superior Saddlery models?",
+   "answer_short": "The site lists Shawn Flarida, Craig Schmersal, Casey Deary, Jason Vanlandingham, the McCutcheon family and others as brand ambassadors.",
+   "answer_full": "The new saddles page lists these riders as trusted by NRHA's elite: Shawn Flarida, Craig Schmersal, Casey Deary, Jason Vanlandingham, Tom McCutcheon, Todd Sommers, Nathan Piper, Cade McCutcheon, Matt Mills and Cira Baeck, with models also named for Mandy and Carlee McCutcheon. NRHA's million-dollar earners page lists Flarida as a Seven Million Dollar Rider, and Deary as a Six Million Dollar Rider as of 2025. A relationship between a rider and a maker is a sponsor arrangement and says nothing by itself about which saddle will fit your horse.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "New Reining Saddles from Superior Saddlery",
+     "url": "https://reiningsaddles.com/new-saddles",
+     "type": "site"
+    },
+    {
+     "title": "Champion Endorsers",
+     "url": "https://reiningsaddles.com/endorsers/",
+     "type": "site"
+    },
+    {
+     "title": "NRHA — Million Dollar Earners",
+     "url": "https://nrha.com/milliondollar",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "5BMoz5nUePE",
+     "title": "2020 NRBC - Superior Saddlery",
+     "channel": "Virtual Horse Help",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0064",
+   "category": "makers",
+   "slug": "what-is-bobs-custom-saddles-known-for",
+   "url": "https://reiningsaddles.com/qa/makers/what-is-bobs-custom-saddles-known-for/",
+   "question": "What is Bob's Custom Saddles known for in reining?",
+   "answer_short": "Bob's Custom is a long-running performance saddle maker. ReiningSaddles.com says its saddles hold value well, and its Bob Avila line is a reining benchmark.",
+   "answer_full": "The FAQ calls Bob's Custom one of the most recognized names in western performance saddlery, with models from entry-level production to full custom NRHA competition saddles, prized in the used market for holding value. An NRHA profile quotes a company vice president saying its saddles have been ridden to win over two million dollars in open reining alone. The European guide says the Bob Avila signature line established many design standards that later makers followed. Certified used inventory on this site regularly includes Bob's Custom saddles.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "NRHA — Behind the Slide: Chris Weaver, Bob's Custom Saddles",
+     "url": "https://nrha.com/?p=1866",
+     "type": "external"
+    },
+    {
+     "title": "Certified Used Reining Saddles",
+     "url": "https://reiningsaddles.com/used-saddles",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "0GlbIN2jsdc",
+     "title": "Bob's Custom Saddles — Reining",
+     "channel": "Bob's Custom Saddles",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0065",
+   "category": "makers",
+   "slug": "who-is-bob-avila",
+   "url": "https://reiningsaddles.com/qa/makers/who-is-bob-avila/",
+   "question": "Who is Bob Avila?",
+   "answer_short": "Bob Avila was a champion horseman, an NRCHA Hall of Famer and an NRHA Open Futurity champion whose name is on a line of Bob's Custom saddles.",
+   "answer_full": "The NRCHA's biography says Avila was a three-time NRCHA Open Snaffle Bit Futurity champion and an NRHA Open Futurity champion, and one of only two people to win the Open at both the NRCHA and NRHA Futurities. He was inducted into the NRCHA Hall of Fame and was a multiple AQHA World Champion. ReiningSaddles.com says Avila has long been associated with Bob's Custom Saddle designs. Equus Magazine reported that he died at the age of 72.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "NRCHA — Bob Avila",
+     "url": "https://www.nrcha.com/athlete/bob-avila/",
+     "type": "external"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "7IuiNmTpGFY",
+     "title": "World Campion Bob Avila - Stories of Greatness",
+     "channel": "Brix Productions",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0066",
+   "category": "makers",
+   "slug": "what-is-donn-leson-reinmaker",
+   "url": "https://reiningsaddles.com/qa/makers/what-is-donn-leson-reinmaker/",
+   "question": "What are Donn Leson Reinmaker and TVB saddles?",
+   "answer_short": "Donn Leson saddles are valued for leatherwork. The Reinmaker is a purpose-built NRHA design and the TVB is a heavier, more traditional build.",
+   "answer_full": "The European guide describes Donn Leson saddles as prized for diagonal basketweave tooling, full floral scroll borders and silver work ranging from refined to spectacular. It calls the Reinmaker a purpose-built NRHA competition design and the TVB a heavier build with more traditional appointments, and says both command strong secondary-market prices. The guide says used Donn Leson saddles in David Solum's inventory are inspected for tree integrity. This is seller-supplied description, so ask for photos and a condition report on a specific saddle.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Certified Used Reining Saddles",
+     "url": "https://reiningsaddles.com/used-saddles",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0067",
+   "category": "makers",
+   "slug": "what-is-kyle-tack",
+   "url": "https://reiningsaddles.com/qa/makers/what-is-kyle-tack/",
+   "question": "What is Kyle Tack and who is it for?",
+   "answer_short": "ReiningSaddles.com describes Kyle Tack as an entry point into purpose-built NRHA equipment at a lower price than Bob's Custom or Donn Leson.",
+   "answer_full": "The European guide says Kyle Tack saddles are an entry point into purpose-built NRHA equipment, competition-capable at lower prices. It suggests them for a junior rider, an adult amateur starting NRHA competition or someone who needs several saddles for a training program. Several Kyle Tack reining saddles appear in the certified used inventory, in a range of seat sizes and conditions. This is the site's and its sponsor's description, so compare tree fit and condition rather than relying on the brand.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Certified Used Reining Saddles",
+     "url": "https://reiningsaddles.com/used-saddles",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0068",
+   "category": "makers",
+   "slug": "which-makers-appear-in-certified-used-reining-saddles",
+   "url": "https://reiningsaddles.com/qa/makers/which-makers-appear-in-certified-used-reining-saddles/",
+   "question": "Which makers appear in certified used reining saddles?",
+   "answer_short": "The FAQ lists Superior Saddlery including Pinnacle builds, Bob's Custom, Donn Leson, Martin Saddlery, Calvin Allen, Tim Bauer and others.",
+   "answer_full": "The FAQ says current certified used inventory includes saddles from Superior Saddlery, including Pinnacle and Maschke builds, Bob's Custom, Donn Leson, Martin Saddlery, Calvin Allen, Tim Bauer and others, and that inventory rotates regularly. The used saddles page lists each saddle with its maker, seat size, condition and price plus shipping. David Solum can notify buyers when a specific maker or size comes in.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Certified Used Reining Saddles",
+     "url": "https://reiningsaddles.com/used-saddles",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0069",
+   "category": "makers",
+   "slug": "what-is-hermann-oak-leather",
+   "url": "https://reiningsaddles.com/qa/makers/what-is-hermann-oak-leather/",
+   "question": "What is Hermann Oak leather and why do reining saddles use it?",
+   "answer_short": "Hermann Oak is a St. Louis tannery founded in 1881 that makes vegetable-tanned saddle leather. Many makers treat it as a benchmark for saddle leather.",
+   "answer_full": "Industry sources say Louis Charles Hermann began tanning in St. Louis in 1881 to serve the local harness trade and settlers heading west. Hermann Oak is described as a vegetable-tanning tannery that uses U.S. steer hides. ReiningSaddles.com calls Hermann Oak the gold standard for American saddlery and lists Wickett and Craig as another premium tannery. It says generic or overseas leather in budget saddles may feel stiff or crack early. Superior Saddlery's lineup uses H/O skirting leather. The FAQ advises looking for full-grain leather, which it says breathes and develops patina, and checking used leather for cracking and surface separation.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Leather Naturally — Hermann Oak Leather",
+     "url": "https://www.leathernaturally.org/our-story/members/hermann-oak-leather/",
+     "type": "external"
+    },
+    {
+     "title": "Shop Talk — A Conversation with Shep Hermann",
+     "url": "https://shoptalk-magazine.com/2018/11/02/a-conversation-with-shep-hermann/",
+     "type": "external"
+    },
+    {
+     "title": "American Cowboy — Hermann Oak Leather",
+     "url": "https://americancowboy.com/?p=2154",
+     "type": "external"
+    },
+    {
+     "title": "Stitchdown — Hermann Oak with Drew Gulick",
+     "url": "https://www.stitchdown.com/stitchdown-shoecast/hermann-oak-drew-gulick/",
+     "type": "external"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "New Reining Saddles from Superior Saddlery",
+     "url": "https://reiningsaddles.com/new-saddles",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0070",
+   "category": "comparisons",
+   "slug": "how-does-a-reining-saddle-differ-from-a-cutting-saddle",
+   "url": "https://reiningsaddles.com/qa/comparisons/how-does-a-reining-saddle-differ-from-a-cutting-saddle/",
+   "question": "How does a reining saddle differ from a cutting saddle?",
+   "answer_short": "A reining saddle has a flat, quiet seat for free weight shifts. A cutting saddle is built to hold the rider in place while the horse works a cow alone.",
+   "answer_full": "The FAQ says cutting saddles have a very deep, forward-balanced seat and high cantle to secure the rider during independent cow work, and that this geometry works against you in reining patterns. CuttingSaddles.com makes the same contrast from the other side: a reining saddle uses a flat minimal seat so the rider can shift weight through spins, rundowns and rollbacks, while a cutting saddle locks the rider in place. The University of Kentucky saddle publication notes that the two are similar in some ways, including fender placement, but that cutting saddles generally have a larger horn and swells.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "CuttingSaddles.com — Cutting Saddle Features Explained",
+     "url": "https://cuttingsaddles.com/cutting-saddle-features",
+     "type": "external"
+    },
+    {
+     "title": "University of Kentucky — Western Saddles",
+     "url": "https://afs.ca.uky.edu/files/western_saddles.pdf",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "oKRqp4hiSCw",
+     "title": "How to Choose a Saddle for Reining or Cutting, part 1",
+     "channel": "Larry Trocha Horse Training",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0071",
+   "category": "comparisons",
+   "slug": "how-does-a-reining-saddle-differ-from-a-cow-horse-saddle",
+   "url": "https://reiningsaddles.com/qa/comparisons/how-does-a-reining-saddle-differ-from-a-cow-horse-saddle/",
+   "question": "How does a reining saddle differ from a reined cow horse saddle?",
+   "answer_short": "A cow horse saddle must handle patterns, fence work and cattle, so its horn, skirts and construction are heavier than a pure pattern reining saddle's.",
+   "answer_full": "The comparison page says the reining saddle is designed for pattern work only, with an ultra-flat seat, a short horn, round skirts, narrow fenders and 7/8 or in-skirt rigging, and is lighter overall. The cow horse saddle must handle reining patterns plus fence and cow work, so it is described as having a slightly more forward-balanced seat, a taller horn used in rope-and-dally classes, longer and squarer skirts, rigging from 7/8 to full, slightly wider fenders and sturdier construction. A breast collar is described as more common in cow horse work.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining vs. Reined Cow Horse Saddles",
+     "url": "https://reiningsaddles.com/reining-vs-cow-horse",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "1BQW0MFUhL8",
+     "title": "Reiner vs Cow Horse",
+     "channel": "Western Horseman",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0072",
+   "category": "comparisons",
+   "slug": "can-i-use-a-reining-saddle-for-cow-horse",
+   "url": "https://reiningsaddles.com/qa/comparisons/can-i-use-a-reining-saddle-for-cow-horse/",
+   "question": "Can I use a reining saddle for cow horse events?",
+   "answer_short": "Many Non Pro competitors do use a reining saddle, but fence and cow work favor a dedicated cow horse saddle, strongly so for Open competitors.",
+   "answer_full": "The comparison page says many Non Pro competitors use a reining saddle for the reining and herd work portions of a cow horse show. In fence work, where the horse tracks cattle at speed and turns hard, it says the higher horn and more supportive seat of a dedicated cow horse saddle give a real advantage and are strongly preferred for Open riders in Snaffle Bit and Hackamore events. The page also reports Andreas Maschke's view that a quality reining saddle can serve double duty at amateur level but that a serious cow horse competitor deserves a purpose-built saddle.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining vs. Reined Cow Horse Saddles",
+     "url": "https://reiningsaddles.com/reining-vs-cow-horse",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0073",
+   "category": "comparisons",
+   "slug": "what-do-reining-and-cow-horse-saddles-have-in-common",
+   "url": "https://reiningsaddles.com/qa/comparisons/what-do-reining-and-cow-horse-saddles-have-in-common/",
+   "question": "What do reining and cow horse saddles have in common?",
+   "answer_short": "Both depend on tree quality, fit Quarter Horse type backs on full or semi-QH bars, and use premium leather in competition-grade versions.",
+   "answer_full": "The comparison page lists three shared points. Tree quality is the non-negotiable foundation of either saddle. The vast majority of NRHA and NRCHA horses are Quarter Horses or crosses with broad muscular backs, so both saddles are typically built on full or semi-QH bars. Top competitors in both disciplines invest in quality leather such as Hermann Oak or Wickett and Craig. As always, tree fit must be confirmed for the individual horse rather than assumed from the discipline.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining vs. Reined Cow Horse Saddles",
+     "url": "https://reiningsaddles.com/reining-vs-cow-horse",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0074",
+   "category": "comparisons",
+   "slug": "how-do-reining-and-cow-horse-saddle-prices-compare",
+   "url": "https://reiningsaddles.com/qa/comparisons/how-do-reining-and-cow-horse-saddle-prices-compare/",
+   "question": "How do reining and cow horse saddle prices compare?",
+   "answer_short": "The comparison page gives new custom prices of about $1,500 to $8,000 or more for reining and $2,000 to $10,000 or more for cow horse saddles.",
+   "answer_full": "Those are the site's figures for new saddles, not quotes. Actual prices depend on the maker, tooling, silver and options. For context the FAQ gives broader reining saddle tiers: entry-level production saddles around $800 to $1,500, mid-range and semi-custom $1,500 to $3,500, and custom saddles from established makers $3,500 to $8,000 or more. Get a written quote from the seller.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining vs. Reined Cow Horse Saddles",
+     "url": "https://reiningsaddles.com/reining-vs-cow-horse",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0075",
+   "category": "buying",
+   "slug": "how-much-does-a-reining-saddle-cost",
+   "url": "https://reiningsaddles.com/qa/buying/how-much-does-a-reining-saddle-cost/",
+   "question": "How much does a reining saddle cost?",
+   "answer_short": "ReiningSaddles.com gives about $800 to $1,500 entry level, $1,500 to $3,500 mid-range, and $3,500 to $8,000 or more for custom, plus certified used.",
+   "answer_full": "These tiers come from the FAQ: entry-level production saddles around $800 to $1,500, mid-range production and semi-custom saddles $1,500 to $3,500, and custom saddles from established makers typically $3,500 to $8,000 or more depending on tooling and maker reputation. It puts certified used saddles from quality makers at $1,200 to $3,500. They are the site's general ranges, not quotes, and shipping is extra. Used listings on the site show a price plus shipping. Ask the seller for the all-in cost before you commit.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Certified Used Reining Saddles",
+     "url": "https://reiningsaddles.com/used-saddles",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0076",
+   "category": "buying",
+   "slug": "do-reining-saddles-hold-their-value",
+   "url": "https://reiningsaddles.com/qa/buying/do-reining-saddles-hold-their-value/",
+   "question": "Do reining saddles hold their value?",
+   "answer_short": "The FAQ says a well-kept custom saddle from a reputable maker can keep 60 to 80 percent of its original value. That is a site claim, not market data.",
+   "answer_full": "The FAQ says quality reining saddles hold value better than most large equestrian purchases, and that a properly cared-for custom saddle from a reputable maker will retain 60 to 80 percent of its original value for many years. It credits an active, competitive used market. No independent resale data is cited for that range, and actual resale depends on maker, condition, seat size and timing. Treat it as a seller's rule of thumb.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0077",
+   "category": "buying",
+   "slug": "is-a-custom-reining-saddle-worth-the-premium",
+   "url": "https://reiningsaddles.com/qa/buying/is-a-custom-reining-saddle-worth-the-premium/",
+   "question": "Is a custom reining saddle worth the premium?",
+   "answer_short": "The FAQ says yes for serious competitors, while recreational riders may get most of the benefit from a certified used saddle at a lower cost.",
+   "answer_full": "The FAQ argues that for serious competitors the premium is justified by a tree built to the horse's measurements, a ground seat shaped to the rider and leather that lasts decades. For recreational or entry-level competitors it says a quality certified used saddle often provides about 90 percent of the performance benefit at 40 to 60 percent of the new custom cost. Those percentages are sponsor estimates. The buying guide's own advice is to buy new when you need a specific tree width not available used, want custom tooling, ride at a high level or will keep the saddle long term.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0078",
+   "category": "buying",
+   "slug": "should-i-buy-a-new-or-certified-used-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/buying/should-i-buy-a-new-or-certified-used-reining-saddle/",
+   "question": "Should I buy a new or a certified used reining saddle?",
+   "answer_short": "Buy new for a specific tree width, custom details or high-level competition. Buy used when learning, budget-limited or with a young horse.",
+   "answer_full": "The buying guide says to buy new when you need a tree width not available used, want custom tooling, color and hardware to match show attire, ride at a high level, or plan to keep the saddle long term built to your specification. It says to buy certified used when you are new to the discipline, budget matters, you want a premium maker without the custom lead time, or your horse's back is still developing, since young horses change. The European guide says certified used saddles are listed at 30 to 60 percent below new retail, a seller claim. Compare actual prices for the saddle you want.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "dHeWwTUfQPk",
+     "title": "STOP! Check This Before You Buy a Used Saddle 🛑🐴",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0079",
+   "category": "buying",
+   "slug": "what-does-certified-used-mean-on-reiningsaddles-com",
+   "url": "https://reiningsaddles.com/qa/buying/what-does-certified-used-mean-on-reiningsaddles-com/",
+   "question": "What does certified used mean on ReiningSaddles.com?",
+   "answer_short": "It means David Solum personally inspected the saddle for tree integrity, sound hardware and accurate leather description. It is not a maker certification.",
+   "answer_full": "The FAQ says every used saddle listed has been personally inspected by David Solum. Certification, as the site uses it, means the tree has been checked for integrity, the rigging and hardware are sound and the leather is accurately described. It does not mean the saddle is new or free of wear. The disclaimers page tells buyers to confirm availability, price, condition, seat size, tree fit, shipping, taxes and return terms with David Solum before purchase. Certification is the seller's inspection, so ask for photos and a condition report.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "Disclaimers",
+     "url": "https://reiningsaddles.com/disclaimers",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0080",
+   "category": "buying",
+   "slug": "can-i-return-a-used-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/buying/can-i-return-a-used-reining-saddle/",
+   "question": "Can I return a used saddle if it does not fit?",
+   "answer_short": "Return terms are set by David Solum and should be agreed before purchase. In general used sales are final unless condition was materially misrepresented.",
+   "answer_full": "The FAQ says return and exchange terms are set by David Solum directly and that in general all used saddle sales are final unless there is a material misrepresentation of condition. It encourages buyers to call or email first, and says remote buyers can send photos of the horse's back and withers for guidance. For international orders the European guide adds that a return involves transatlantic shipping and customs on re-import, and that custom-built saddles are typically non-returnable. Get return terms in writing.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Disclaimers",
+     "url": "https://reiningsaddles.com/disclaimers",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0081",
+   "category": "buying",
+   "slug": "how-do-i-buy-a-used-reining-saddle-remotely",
+   "url": "https://reiningsaddles.com/qa/buying/how-do-i-buy-a-used-reining-saddle-remotely/",
+   "question": "How do I buy a used reining saddle without trying it?",
+   "answer_short": "Discuss your horse's measurements and seat size, review photos and the listing, ask about tree width and condition, then settle shipping and terms.",
+   "answer_full": "The FAQ lists four steps: discuss the horse's measurements and your seat size preference; review all photos and the detailed listing; ask specific questions about tree width, ground seat shape, rigging and leather condition; and discuss shipping logistics and cost. Extra photos or video are common requests. A wither tracing and photos of your horse from behind, the side and above make the discussion more useful, per the European guide. The contact page lists David Solum's phone and email.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Contact David Solum",
+     "url": "https://reiningsaddles.com/contact",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "dHeWwTUfQPk",
+     "title": "STOP! Check This Before You Buy a Used Saddle 🛑🐴",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0082",
+   "category": "buying",
+   "slug": "is-financing-available-for-used-reining-saddles",
+   "url": "https://reiningsaddles.com/qa/buying/is-financing-available-for-used-reining-saddles/",
+   "question": "Is financing available for used reining saddles?",
+   "answer_short": "ReiningSaddles.com does not offer financing itself. Payment terms are handled directly between the buyer and David Solum.",
+   "answer_full": "The FAQ says financing options are not offered through the site directly and that buyers should contact David Solum to discuss payment arrangements. It adds that some buyers use third-party equine financing or personal financing, and that all payment terms are between the buyer and David Solum. The site does not name a financing provider, so compare terms yourself before agreeing to any.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0083",
+   "category": "buying",
+   "slug": "what-should-i-check-before-buying-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/buying/what-should-i-check-before-buying-a-reining-saddle/",
+   "question": "What should I check before buying a reining saddle?",
+   "answer_short": "Check tree type, gullet clearance, bar contact, seat size, rigging, leather, stitching and stirrup leathers, and ride in it if you can.",
+   "answer_full": "The buying guide's checklist covers: tree type matching your horse; at least two finger widths of gullet clearance; bars sitting flat with no bridging or rocking; seat size for your inseam; the deepest point of the seat centered; rigging position and condition; leather free of cracking, delamination or dry rot; a tree that does not rock on a flat surface; fender angle; stitching at the rigging, latigo holder and cantle; safe stirrup leathers; no musty or chemical smell; and a ride if possible. Tree fit comes first, because the guide says a saddle with the wrong tree never fits however much padding is added.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0084",
+   "category": "buying",
+   "slug": "what-questions-should-i-ask-a-reining-saddle-seller",
+   "url": "https://reiningsaddles.com/qa/buying/what-questions-should-i-ask-a-reining-saddle-seller/",
+   "question": "What questions should I ask a reining saddle seller?",
+   "answer_short": "Ask for the tree maker and gullet width, the fork type, cantle height, seat size, rigging, skirt length, tree testing, photos, total cost and return terms.",
+   "answer_full": "The European guide's list includes: which NRHA level the saddle suits; the tree maker, model and exact gullet width in inches; whether the fork is slick; the cantle height; seat size and material; whether rigging is in-skirt and its position; skirt length relative to your horse's back; weight; and for used saddles, how and by whom the tree was tested. It also lists whether the photos are current, the full landed cost to your country, who is responsible for customs and VAT, whether the saddle is insured in transit, the return terms and the payment schedule.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0085",
+   "category": "care",
+   "slug": "how-should-i-care-for-a-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/care/how-should-i-care-for-a-reining-saddle/",
+   "question": "How should I care for a reining saddle?",
+   "answer_short": "Wipe sweat after each ride, clean then condition monthly, avoid petroleum products, store cool and dry, and keep it on a proper rack.",
+   "answer_full": "The FAQ lists five habits: wipe off sweat with a clean damp cloth after every ride and let the saddle dry naturally, never near direct heat; condition the leather monthly, more in dry climates, with a quality conditioner such as Leather Therapy, Leather New or Bick 4; clean with a pH-neutral cleaner before conditioning; store somewhere cool and dry; and use a proper rack, never resting the saddle on its side or on the horn. It cautions against petroleum-based products, which it says dry leather over time. Follow the leather maker's care instructions for your saddle.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "EKpFRvB5QJ4",
+     "title": "How to Clean, Oil and Condition a Western Reining Saddle",
+     "channel": "LoneStarWoman Equestrian",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0086",
+   "category": "care",
+   "slug": "how-often-should-a-reining-saddle-be-serviced",
+   "url": "https://reiningsaddles.com/qa/care/how-often-should-a-reining-saddle-be-serviced/",
+   "question": "How often should a reining saddle be serviced?",
+   "answer_short": "For regularly ridden competition saddles, have a maker or fitter inspect the tree, rigging and stress points yearly and budget about $100 to $300.",
+   "answer_full": "The FAQ recommends an annual inspection of the tree, rigging and all stress points by a qualified saddle maker or fitter, and a close look at rigging hardware because a cracked dee ring or failing rigging plate can be a safety hazard. It says high-stress stitching at the rigging attachment, latigo holder and fender tops should be restitched when it shows significant wear, and suggests $100 to $300 a year for preventive maintenance on a well-used competition saddle. That budget is the site's estimate.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "R2-ox1LfT9Q",
+     "title": "Saddle Care and Maintenance",
+     "channel": "SCHLEESE SADDLERY",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0087",
+   "category": "care",
+   "slug": "my-saddle-has-mold-is-it-ruined",
+   "url": "https://reiningsaddles.com/qa/care/my-saddle-has-mold-is-it-ruined/",
+   "question": "My saddle has mold. Is it ruined?",
+   "answer_short": "Surface mold is not necessarily ruinous. Wipe with equal parts white vinegar and water, dry fully and condition; deep mold needs a maker's opinion.",
+   "answer_full": "The FAQ says to clean affected areas with a solution of equal parts white vinegar and water on a clean cloth without saturating the leather, let it dry completely and then condition well. Mold that has penetrated deeply may have compromised the leather, and the FAQ advises having a saddle maker evaluate severe cases. Prevention is low humidity with airflow, and it advises against sealed tack trunks in warm climates.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "1qg7C71v_mU",
+     "title": "How to clean and restore moldy leather horse tack - A Bridle",
+     "channel": "LoneStarWoman Equestrian",
+     "fit": "good",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0088",
+   "category": "care",
+   "slug": "how-do-i-inspect-leather-on-a-used-reining-saddle",
+   "url": "https://reiningsaddles.com/qa/care/how-do-i-inspect-leather-on-a-used-reining-saddle/",
+   "question": "How do I inspect the leather on a used reining saddle?",
+   "answer_short": "Check the rigging areas, under the jockeys and the tops of the fenders for cracking, peeling or dry rot, and note any musty or chemical smell.",
+   "answer_full": "The buying guide says to examine leather at the rigging areas, which take high stress, under the jockeys and at fender tops where sweat collects. Good leather that has been cared for wears gradually, while cheap leather cracks, peels or dry-rots. It also advises looking for consistent grain and no spongy spots and notes that a musty or chemical smell can indicate mold or poor tanning. The FAQ adds that full-grain leather that has been properly conditioned should feel supple and consistent.",
+   "sponsor_supplied": false,
+   "sources": [
+    {
+     "title": "Reining Saddle Buying Guide",
+     "url": "https://reiningsaddles.com/buying-guide",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "f23O0_s-QMM",
+     "title": "Used Saddle Safety Check;  What to look for when shopping used Western & English Saddles",
+     "channel": "High Tail Tack & saddle fitting ",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0089",
+   "category": "international",
+   "slug": "can-reining-saddles-be-shipped-internationally",
+   "url": "https://reiningsaddles.com/qa/international/can-reining-saddles-be-shipped-internationally/",
+   "question": "Can reining saddles be shipped internationally?",
+   "answer_short": "Yes. David Solum ships to European buyers, including Germany, the Netherlands, France and Austria, and the buyer pays customs, VAT and import fees.",
+   "answer_full": "The FAQ says David Solum regularly ships to European buyers, particularly in Germany, the Netherlands, France and Austria, and that international buyers are responsible for all customs duties, VAT and import fees in their country, which can be substantial in the EU. David can provide shipping quotes and work with buyers on packing. The European guide adds that phone and email are the reliable channels, and that the buyer should include their country and time zone in the first message.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "usKkgF0tLtY",
+     "title": "How to Package a saddle in less than 4 minutes! - Top tips on boxing up your saddle safely.",
+     "channel": "The Saddle Bank",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0090",
+   "category": "international",
+   "slug": "how-are-saddles-packed-for-shipping",
+   "url": "https://reiningsaddles.com/qa/international/how-are-saddles-packed-for-shipping/",
+   "question": "How are saddles packed for shipping and what does it cost?",
+   "answer_short": "The FAQ describes crates or heavy boxes with foam padding and gives $150 to $400 in the US and $400 to $800 or more abroad. Get a written quote.",
+   "answer_full": "The FAQ says saddles are typically shipped in custom-built wooden crates or heavy-duty boxes with substantial foam padding to protect the tree, horn and cantle, and that a tree cracked in transit is a total loss. It gives $150 to $400 within the continental US and $400 to $800 or more for international shipments depending on destination and declared value. The European guide gives a narrower freight range of $150 to $350 for Europe, so the site's figures differ. Treat both as estimates and get a quote for your address.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "usKkgF0tLtY",
+     "title": "How to Package a saddle in less than 4 minutes! - Top tips on boxing up your saddle safely.",
+     "channel": "The Saddle Bank",
+     "fit": "partial",
+     "status": "held_pending_review"
+    },
+    {
+     "id": "QAWfiAh_nuU",
+     "title": "HARRIS How-To Series: Boxing a Saddle For Shipping",
+     "channel": "Harris Leather and Silverworks",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0091",
+   "category": "international",
+   "slug": "do-european-buyers-pay-vat-and-duty-on-a-us-saddle",
+   "url": "https://reiningsaddles.com/qa/international/do-european-buyers-pay-vat-and-duty-on-a-us-saddle/",
+   "question": "Do European buyers pay VAT and customs duty on a US saddle?",
+   "answer_short": "Yes. Import VAT applies at the destination rate, for example 19% in Germany and 20% in France, plus customs duty listed at 2.7% for saddlery.",
+   "answer_full": "VAT rates on the EU's Your Europe pages are 19% in Germany, 20% in France and Austria and 21% in the Netherlands. Saddlery falls under tariff heading 4201, and the EU's third-country duty for code 4201 00 00 is listed at 2.7%, to be confirmed on the EU TARIC database for your shipment. Note: the European guide previously cited HS code 9201.30 for saddles. That is not the saddlery heading, so the page has been corrected to 4201. The FAQ's statement that combined import costs can add 20 to 25 percent or more is a general estimate, and your customs authority sets the actual figures.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    },
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Your Europe — VAT rules and rates",
+     "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+     "type": "external"
+    },
+    {
+     "title": "EU tariff number 42010000 (third-country duty)",
+     "url": "https://www.tariffnumber.com/2026/42010000",
+     "type": "external"
+    },
+    {
+     "title": "UK Trade Tariff — Heading 4201 saddlery and harness",
+     "url": "https://www.gov.uk/trade-tariff/headings/4201",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0092",
+   "category": "international",
+   "slug": "what-is-the-landed-cost-of-a-us-reining-saddle-in-germany",
+   "url": "https://reiningsaddles.com/qa/international/what-is-the-landed-cost-of-a-us-reining-saddle-in-germany/",
+   "question": "What is the landed cost of a US reining saddle in Germany?",
+   "answer_short": "A $4,000 saddle with $250 freight and $50 insurance works out to roughly $5,290 delivered in Germany, about 32 percent over the saddle price.",
+   "answer_full": "Worked example using the European guide's inputs and the figures above: saddle $4,000, freight $250 and insurance $50 give a customs value of $4,300. Duty at 2.7% is about $116. German VAT at 19% on the customs value plus duty, $4,416, is about $839. Adding a carrier brokerage fee of roughly 30 euros, about $33, gives roughly $5,290. The guide's own example reached about $5,280 using a slightly different VAT figure. Rates, exchange rates and fees change, and your customs authority decides what applies, so use this as a planning estimate only. It is not tax or customs advice.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Your Europe — VAT rules and rates",
+     "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+     "type": "external"
+    },
+    {
+     "title": "EU tariff number 42010000 (third-country duty)",
+     "url": "https://www.tariffnumber.com/2026/42010000",
+     "type": "external"
+    },
+    {
+     "title": "Celna24 — Customs tariff heading 4201",
+     "url": "https://celna24.pl/customs-tariff/4201",
+     "type": "external"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "REIN-QA-0093",
+   "category": "international",
+   "slug": "who-is-responsible-for-customs-and-vat-on-an-international-saddle",
+   "url": "https://reiningsaddles.com/qa/international/who-is-responsible-for-customs-and-vat-on-an-international-saddle/",
+   "question": "Who is responsible for customs and VAT on an international saddle order?",
+   "answer_short": "The buyer. The European guide says shipping, duties, VAT and brokerage are the buyer's responsibility, and the seller can supply invoice documentation.",
+   "answer_full": "The European guide states that shipping costs, import duties, VAT and customs brokerage fees are entirely the buyer's responsibility and vary by destination, and that ReiningSaddles.com and its sponsors are not responsible for them. The FAQ says David Solum can provide accurate invoice documentation to support customs clearance. The guide's checklist also suggests confirming that the declared value on the paperwork equals the purchase price, and that you are prepared to pay VAT and duty on delivery.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    },
+    {
+     "title": "Reining Saddle FAQ",
+     "url": "https://reiningsaddles.com/faq",
+     "type": "site"
+    }
+   ],
+   "videos": [
+    {
+     "id": "3CjG18EQtrE",
+     "title": "Customs Duty vs Import VAT: What Is a Cost and What Comes Back?",
+     "channel": "A.R.P. Consulting",
+     "fit": "partial",
+     "status": "held_pending_review"
+    }
+   ]
+  },
+  {
+   "id": "REIN-QA-0094",
+   "category": "international",
+   "slug": "what-should-i-send-a-us-seller-when-ordering-from-europe",
+   "url": "https://reiningsaddles.com/qa/international/what-should-i-send-a-us-seller-when-ordering-from-europe/",
+   "question": "What should I send a US seller when ordering a saddle from Europe?",
+   "answer_short": "Send a wither tracing, photos from behind, the side and above, back length, the horse's breed, age and weight, and any past fit problems.",
+   "answer_full": "The European guide lists what to provide: a wither tracing as a photo or scan; photos from behind, from the left side and from above; the back length from the tip of the shoulder blade to the last rib; and the horse's breed, age, weight, height and conditioning, plus any history of fit issues or back soreness. It says payment from Europe is typically by bank wire or major credit card, that a custom order needs a deposit to begin work, and that you should confirm accepted methods first. Central European buyers will find the best phone overlap in the European afternoon.",
+   "sponsor_supplied": true,
+   "sources": [
+    {
+     "title": "European Reining Saddle Guide",
+     "url": "https://reiningsaddles.com/european-reining-saddle-guide",
+     "type": "site"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}
